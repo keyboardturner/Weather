@@ -512,7 +512,6 @@ local SlowFallEffectTable = {
     1282407,
     1282409,
     1282489,
-    1283542,
     1283575,
     1285447,
     1285736,
@@ -532,6 +531,8 @@ local SlowFallEffectTable = {
     1308242,
     1312399,
     1325695,
+    1327496,
+    1329562,
 };
 
 WeatherAddon.SlowFallEffectTable = SlowFallEffectTable;

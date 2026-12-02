@@ -1,5 +1,9 @@
 [Full Changelog & Previous Releases](https://github.com/keyboardturner/Weather/releases)
 
+# 0.1.2
+
+12.1.7 toc update
+
 # 0.1.1a
 
 Fixed critical bug that prevented the whole addon from doing things apparently or something
